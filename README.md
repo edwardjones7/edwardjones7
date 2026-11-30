@@ -1,5 +1,7 @@
 # Ed Jones
 
-swe. ai, full-stack, and cybersec. cs '27
+swe. ai, full-stack, and cybersec. cs '27 at rowan
 
-[elenos.ai](https://elenos.ai) · [LinkedIn](https://linkedin.com/in/edwardjones-dev) · edwardjonescontact@gmail.com
+**open to swe / ai roles**
+
+building for clients [elenos.ai](https://elenos.ai) · [LinkedIn](https://linkedin.com/in/edwardjones-dev) · edwardjonescontact@gmail.com
