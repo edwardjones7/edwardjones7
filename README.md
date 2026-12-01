@@ -1,4 +1,4 @@
-# [Ed Jones](https://edjones.xyz)
+# Ed Jones
 
 swe. ai, full-stack, and cybersec. cs '27 at rowan
 
